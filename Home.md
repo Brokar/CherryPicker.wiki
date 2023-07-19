@@ -3,7 +3,9 @@
 On a random map, pick up the most berries in x amount of turn. Turn based game.
 
 # 1. Create Python game
-Object oriented? Framework? Numpy?
+Object oriented. 
+-Choose code standard. 
+-Git structure. Framework? Numpy?
 ## Generate random map
 ## Create player (controllable) and bot (simple random actions)
 # 2a. Create AI
@@ -14,7 +16,9 @@ Object oriented? Framework? Numpy?
 -Pygame ?
 # 3. Improve game
 ## -Day/night
+## -Real time
 ## -Skill trade off (movement speed, pick up speed, vision)
 ## -Map obstacle
 ## -More bot
 ## -Diplomacy
+## Campaign
