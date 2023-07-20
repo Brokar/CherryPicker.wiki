@@ -45,7 +45,7 @@ Object oriented.
 ### 3. Improve game
 #### -Day/night
 #### -Real time
-#### -Skill trade off (movement speed, pick up speed, vision)
+#### -Skill trade off (movement speed, pick up speed, vision, carrying capacity)
 #### -Map obstacle
 #### -More bot
 #### -Diplomacy
